@@ -1,0 +1,8 @@
+1. Comcast's throttling of Bittorrent traffic
+In October 2007, it was reported that Comcast, largest internet provider in United States at the time, was interfering with subscribers peer-to-peer file sharing. Based on tests, it has been found that Comcast's equipment sent invisible to user messages from other computer in a Bittorrent connection, causing uploads to be blocked or delayed, while downloads continued. Comcast did not directly address specific allegations, telling only that it was not blocking access to any applications, which was technically true, because users could still download. But this was misleading, as Bittorrent relies on peer-to-peer uploads to enable downloads, which meant that if uploads does not work neither downloads do. No evidence that Comcast was interfering with other peer-to-peer services such as Joost, Skype or Vudu has been found [1].
+
+2. The NSA-AT&T Room 641A Mass Spying
+One of AT&T employees named Mark Klein noticed that NSA (National Security Agency) had installed secret room 641A, where Internet traffic was copied from AT&T circuits and routed to duplicate data. After retiring Klein brought over a hundred pages of evidence to the EFF (Electronic Frontier Foundation) in 2006 and shared information with major media outlets, Congressional staffers and senators, even though AT&T threatened to sue him. EFF used this evidence to bring lawsuits 'Hepting v. AT&T' and 'Jewel v. NSA'. Both EDD and Klein were ultimately let down by Congress and the Courts [2].
+
+[1] https://www.foxnews.com/story/comcast-hinders-customers-internet-traffic
+[2] https://www.eff.org/deeplinks/2025/03/memoriam-mark-klein-att-whistleblower-about-nsa-mass-spying

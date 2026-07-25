@@ -1,0 +1,8 @@
+I chose SolarWinds (2020) and LastPass (2022)
+
+Solarwinds cyber attack became public in December 2020, even though this attack lasted nearly two years, starting at October 2018. SEC (U.S Securities and Exchange Commission) has stated that Solarwinds had known about their cybersecurity weaknesses, but disclosed only generic and hypothetical risks, ignoring other risks and misleading investors. Possible reason for that, is to avoid company's reputation and financial loss. Later, company did disclose the breach, admitting that they had ignored red flags about company's cyber risks, even though they were well known. Later disclosure lead to reputational damage and SEC enforcement charging company for misleading the investing public and failing to protect company's assets [1].
+
+LastPass cyber attack occurred and became public both in August 2022, however full extent of the breach became public only in November and full extent was disclosed on December of the same year. Delayed disclosure meant that users did not have a clue for several months that encrypted copies of their passwords and vaults was stolen. Because of that users could not take steps to protect their accounts and data in time. Possible reasons for delaying disclosure is that LastPass was still investigating the incident and wanted to minimise reputation and financial loss. However this delay lead to many customers losing trust to company and switching to analogues. In addition to that company faced lawsuits and criticism from cybersecurity specialists [2].
+
+[1] https://www.sec.gov/newsroom/press-releases/2023-227
+[2] https://blog.lastpass.com/posts/notice-of-recent-security-incident

@@ -1,0 +1,15 @@
+1. Heartbleed attack on Canada revenue agency
+In 2014 Canadian police alleged that 19-years-old university student Stephen Arthuro Solis-Reyes, exploited Heartbleed to extract private information from CRA (Canada Revenue Agency) servers. Heartbleed being security flaw in OpenSSL cryptographic software, that allows attackers to read sensitive data stored in servers memory. OpenSSL software is used by the CRA website. 900 SIN (Social Insurance Number) were stolen according to CRA. This lead to agency temporarily shutting down parts of its website, after they discovered the vulnerability, to prevent further data from being stolen. As result of the investigation Solis-Reyes was arrested, his home equipment was seized and he was charged for unauthorized use of computer and mischief relation to data. [1] [2]
+
+2. Playstation 3 ECDSA implementation vulnerability
+At 2010 CCC (Chaos Communication Congress) group 'fail0verflow' showed that Sony has failed to implement ECDSA correctly. For correct implementation different random number has to be generated for each signature. This failure allowed to recover the ECDSA private key used by sony to sign their software. Week later 'geohot' (Geogre Hotz) published private key with program, proving that key was valid. Exposed private key, meant anyone could sign software as official and run it on PS3 (PlayStation 3) console. Because public key was embedded in console, Sony could not update existing consoles to fix this issue. Instead Sony fired a lawsuit against 'fail0verflow' and 'geohot'. [3] [4]
+
+3. University of Amsterdam OV-chipkaart attack
+In 2007 students from University of Amsterdam found a way to reprogram single-use OV-chipkaart (openbaar vervoer chipkaart) cards for unlimited use. Those cards used MIFARE ultralight technology and did not have encryption. No encryption lead to possibility to reprogram cards for unlimited use. Operator of OV-chipkaarts fixed software bug that allowed this behavior. This case combined with other attacks on OV-chipkaarts pointed on security weakness of the system and new cards were issued with more secure chip technology. It was confirmed and stated that fraud was reduced to minimum. New cards used 'Infineon' chip instead of MIFARE. [5]
+
+
+[1] https://www.cbc.ca/news/politics/stephen-arthuro-solis-reyes-charged-in-heartbleed-related-sin-theft-1.2612526
+[2] https://www.heartbleed.com/
+[3] https://en.wikipedia.org/wiki/PlayStation_3_homebrew
+[4] https://en.wikipedia.org/wiki/Chaos_Communication_Congress
+[5] https://en.wikipedia.org/wiki/OV-chipkaart

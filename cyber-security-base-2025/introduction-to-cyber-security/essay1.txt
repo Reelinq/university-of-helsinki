@@ -1,0 +1,34 @@
+1. Asahi data breach [1]
+Attack occurred on 29th September 2025. As result, personal information of ~1.91 million people including customers and employees might have been accessed.
+
+Direct costs included customer notification, technical investigations, system restoration and security improvements, through following actions: Hiring cybersecurity experts, performing forensic analysis and integrity checks, improving network protection and setting up contact point [2][3].
+
+Indirect costs included revenue losses (declined by 20%) and business interruption. Customer loss and brand damage are possible but no publicly confirmed [2][3][4].
+
+2. Co-op cyber attack [1]
+
+Cyber attack occurred in late April 2025 [5]. As result, personal information of Co-op Group members such as names and contact details has been accessed [6].
+
+Direct costs included technical investigations, customer notification and incident response. Co-op hired cybersecurity specialist (NCSC) and law enforcement (NCA) to investigate what happened, secure their systems and notify affected people [6].
+
+Indirect costs included mainly revenue loss [7]. Co-op estimated that cyberattack had a £285 million impact on revenue. Other impacts including loss of customers, loss of brand value and increase in insurance are possible but not publicly confirmed.
+
+
+3. Coinbase hack [1]
+
+On 11th May 2025, Coinbase received email claiming to have obtained certain Coinbase customer account information and internal Coinbase documentation [8]. Coinbase refused to pay $20 million ransom demand [9].
+
+Direct costs included incident investigation, customer notification, better fraud monitoring and additional security. Coinbase also cooperated with law enforcement and established $20 million reward for information leading to arrest of criminals [9]. Coinbase estimated incident-related costs to be between $180 million and $400 million [8].
+
+Indirect costs included only increasing operating expenses that were associated with data theft. Other impacts are only potential [8].
+
+
+[1] https://www.infosecurity-magazine.com/news-features/top-10-cyberattacks-of-2025/
+[2] https://www.asahigroup-holdings.com/en/newsroom/detail/20251127-0204.html
+[3] https://www.ubcom.eu/en/the-direct-and-indirect-costs-of-a-cyber-attack/
+[4] https://www.asahigroup-holdings.com/en/ir/event/presentation/2025/qa_yearend.html
+[5] https://www.reuters.com/world/uk/britains-co-op-is-latest-retailer-be-hit-by-cyber-attack-2025-04-30/
+[6] https://www.co-operative.coop/media/news-releases/cyber-incident-update
+[7] https://www.co-operative.coop/annual-results
+[8] https://www.sec.gov/Archives/edgar/data/1679788/000167978825000094/coin-20250514.htm
+[9] https://www.coinbase.com/en-gb/blog/protecting-our-customers-standing-up-to-extortionists

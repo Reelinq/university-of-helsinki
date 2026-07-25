@@ -1,0 +1,12 @@
+Botnet is group of devices such as computers, smartphones or IoT (Internet of Things) devices connected to each other via internet that can be controlled remotely by a hijacker. Botnets can be used to perform DDoS (distributed denial of service) attacks, steal data, send spam, and allow attacker to access device and it's connection. Each compromised device (bot) is created when it is infected with malware. [1]
+
+First case is 'The Mirai Botnet' from 2016. Mirai targeted consumer IoT devices, primary routers, cameras connected via network and DVRs (Digital Video Recorder), by exploiting devices with default factory credentials, hardcoded credentials or brute forcing Linux-based devices. Botnet was used to make DDos (Distributed Denial of Service) attacks. Source code of Mirai was leaked week and a half after largest DDoS attack the cloud provider Akamai has ever seen happened [2].
+
+Second case is 'GameOver Zeus' from 2014. GameOver Zeus was designed to steal banking and other credentials on devices it infected. It spread through email or phishing messages. Unlike other Zeus variants, GameOver uses peer-to-peer command-and-control network rather than a server, which allows giving instructions from any infected computer. This made takedown of botnet harder. Losses to GameOver Zeus were estimated to be $100+ million.
+
+Third case is 'Bredolab' from 2009. Bredolab was Trtojan botnet, which allowed attackers to capture bank login details and other sensitive information from infected devices. Bredolab has infected estimated 30 million computers in a little over a year (15 months).
+
+[1] https://en.wikipedia.org/wiki/Botnet
+[2] https://www.cyber.nj.gov/threat-landscape/malware/botnets/mirai
+[3] https://www.fbi.gov/news/stories/gameover-zeus-botnet-disrupted
+[4] https://www.theregister.com/security/2010/10/26/dutch-police-behead-bredolab-botnet/1512834
