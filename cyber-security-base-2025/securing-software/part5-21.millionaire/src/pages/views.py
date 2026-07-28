@@ -1,0 +1,71 @@
+from django.shortcuts import render, redirect
+
+from .models import questions
+
+def find_topic(tid):
+	for q in questions:
+		if q['id'] == tid:
+			return q
+	return None
+
+
+def quizView(request, tid):
+	topic = find_topic(tid)
+
+	request.session['level'] = 0
+	request.session['quiz_failed'] = False
+	request.session['topic_id'] = tid
+
+	return render(request, 'pages/question.html', {'topic' : topic, 'question' : topic['questions'][0]})
+
+
+
+def answerView(request, tid, aid):
+	if request.session.get('topic_id') != tid or request.session.get('quiz_failed'):
+		return redirect('/cheater/')
+
+	topic = find_topic(tid)
+
+	level = request.session['level']
+
+	if topic['questions'][level]['correct'] == aid:
+		level += 1
+		request.session['level'] = level
+
+		if level == len(topic['questions']):
+			request.session['quiz_finished'] = True
+			return redirect('/finish/')
+
+		return render(request, 'pages/question.html', {'topic' : topic, 'question' : topic['questions'][level]})
+	else:
+		request.session['quiz_failed'] = True
+		return redirect('/incorrect/')
+
+
+def incorrectView(request):
+	return render(request, 'pages/incorrect.html')
+
+
+def finishView(request):
+	if not request.session.get('quiz_finished'):
+		return redirect('/cheater/')
+	return render(request, 'pages/finish.html')
+
+
+def cheaterView(request):
+	return render(request, 'pages/cheater.html')
+
+
+def thanksView(request):
+	# Like we were going to pay anyone
+	return render(request, 'pages/thanks.html')
+
+
+
+def topicView(request, tid):
+	topic = find_topic(tid)
+	return render(request, 'pages/topic.html', {'topic' : topic})
+
+
+def topicsView(request):
+	return render(request, 'pages/topics.html', {'questions' : questions})
