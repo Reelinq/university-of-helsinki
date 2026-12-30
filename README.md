@@ -6,6 +6,7 @@ Courses I have completed from the University of Helsinki.
 |---|---|
 | [`full-stack-open`](https://github.com/Reelinq/fullstackopen-course) | [Full Stack Open](https://fullstackopen.com/en/) |
 | [`python-programming-mooc-2024`](python-programming-mooc-2024) | [Python Programming MOOC 2024](https://programming-24.mooc.fi/) |
+| [`cyber-security-base-2025`](cyber-security-base-2025) | [Cyber Security Base](https://cybersecuritybase.mooc.fi/), 2025–2026 edition: Introduction to cyber security and Securing software |
 
 ## Why is Full Stack Open a submodule?
 
