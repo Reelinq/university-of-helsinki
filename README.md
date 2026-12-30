@@ -5,6 +5,7 @@ Courses I have completed from the University of Helsinki.
 | Folder | Course |
 |---|---|
 | [`full-stack-open`](https://github.com/Reelinq/fullstackopen-course) | [Full Stack Open](https://fullstackopen.com/en/) |
+| [`python-programming-mooc-2024`](python-programming-mooc-2024) | [Python Programming MOOC 2024](https://programming-24.mooc.fi/) |
 
 ## Why is Full Stack Open a submodule?
 
